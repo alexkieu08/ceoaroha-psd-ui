@@ -1,0 +1,15 @@
+# Green Code Framework Rules
+
+Always follow these Green Computing and Resource Optimization guidelines for this project:
+
+## Backend Standards (Go / Rust)
+- **Safe Compiled Runtimes**: Use low-overhead compiled languages (Go or Rust) to eliminate garbage collection spikes and CPU cycle waste.
+- **Minimal Dependencies**: Keep external imports to an absolute minimum to reduce container compilation energy and keep binary sizes tiny.
+- **Zero-Copy Ingestion**: Use zero-copy parsing and stream-based decoding (e.g., `json.NewDecoder` in Go) to parse payloads directly from connections.
+- **Argon2id Calibration**: Configure Argon2id to: `time=1` pass, `memory=32768` (32MB), `threads=2` parallelism.
+- **Non-Blocking I/O**: Use async connection pools for PostgreSQL and Redis to eliminate idle thread allocations.
+- **Compiler Optimization**: Always run optimizations (e.g., `-O3` / `-ldflags="-s -w"` for stripping symbols).
+
+## Frontend Standards
+- **Vanilla Core**: Rely on Vanilla HTML, CSS, and JS to reduce build energy and keep network payload transfer size minimal.
+- **No Heavy Frameworks**: Avoid bloated frontend frameworks unless explicitly requested, minimizing bundler execution energy and client CPU cycles.

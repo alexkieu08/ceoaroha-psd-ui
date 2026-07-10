@@ -1,0 +1,591 @@
+{
+  "width": 2732,
+  "height": 2048,
+  "layers": [
+    {
+      "index": 0,
+      "name": "Background",
+      "kind": "pixel",
+      "path": "Background",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        0,
+        0,
+        2732,
+        2048
+      ],
+      "width": 2732,
+      "height": 2048,
+      "asset_path": "assets/000_Background.png"
+    },
+    {
+      "index": 1,
+      "name": "yellow bg",
+      "kind": "pixel",
+      "path": "yellow bg",
+      "is_group": false,
+      "visible": true,
+      "opacity": 218,
+      "bbox": [
+        0,
+        0,
+        2732,
+        2048
+      ],
+      "width": 2732,
+      "height": 2048,
+      "asset_path": "assets/001_yellow_bg.png"
+    },
+    {
+      "index": 2,
+      "name": "Layer 14",
+      "kind": "pixel",
+      "path": "Layer 14",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 3,
+      "name": "sun beam",
+      "kind": "pixel",
+      "path": "sun beam",
+      "is_group": false,
+      "visible": true,
+      "opacity": 175,
+      "bbox": [
+        0,
+        8,
+        2732,
+        2048
+      ],
+      "width": 2732,
+      "height": 2040,
+      "asset_path": "assets/003_sun_beam.png"
+    },
+    {
+      "index": 4,
+      "name": "foreground",
+      "kind": "pixel",
+      "path": "foreground",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        0,
+        955,
+        2732,
+        2048
+      ],
+      "width": 2732,
+      "height": 1093,
+      "asset_path": "assets/004_foreground.png"
+    },
+    {
+      "index": 5,
+      "name": "Layer 17",
+      "kind": "pixel",
+      "path": "Layer 17",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 6,
+      "name": "Layer 17",
+      "kind": "pixel",
+      "path": "Layer 17",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        40,
+        893,
+        1229,
+        2048
+      ],
+      "width": 1189,
+      "height": 1155,
+      "asset_path": "assets/006_Layer_17.png"
+    },
+    {
+      "index": 7,
+      "name": "rope",
+      "kind": "pixel",
+      "path": "rope",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        603,
+        478,
+        2056,
+        1485
+      ],
+      "width": 1453,
+      "height": 1007,
+      "asset_path": "assets/007_rope.png"
+    },
+    {
+      "index": 8,
+      "name": "Layer 15",
+      "kind": "pixel",
+      "path": "Layer 15",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        320,
+        977,
+        1593,
+        1892
+      ],
+      "width": 1273,
+      "height": 915,
+      "asset_path": "assets/008_Layer_15.png"
+    },
+    {
+      "index": 9,
+      "name": "Layer 16",
+      "kind": "pixel",
+      "path": "Layer 16",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        472,
+        1235,
+        669,
+        1387
+      ],
+      "width": 197,
+      "height": 152,
+      "asset_path": "assets/009_Layer_16.png"
+    },
+    {
+      "index": 10,
+      "name": "Layer 19",
+      "kind": "pixel",
+      "path": "Layer 19",
+      "is_group": false,
+      "visible": true,
+      "opacity": 129,
+      "bbox": [
+        393,
+        1363,
+        616,
+        1520
+      ],
+      "width": 223,
+      "height": 157,
+      "asset_path": "assets/010_Layer_19.png"
+    },
+    {
+      "index": 11,
+      "name": "sun glow",
+      "kind": "pixel",
+      "path": "sun glow",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        1076,
+        36,
+        2732,
+        1387
+      ],
+      "width": 1656,
+      "height": 1351,
+      "asset_path": "assets/011_sun_glow.png"
+    },
+    {
+      "index": 12,
+      "name": "sun flare",
+      "kind": "pixel",
+      "path": "sun flare",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        1462,
+        0,
+        2732,
+        899
+      ],
+      "width": 1270,
+      "height": 899,
+      "asset_path": "assets/012_sun_flare.png"
+    },
+    {
+      "index": 13,
+      "name": "sun body",
+      "kind": "pixel",
+      "path": "sun body",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        919,
+        0,
+        2642,
+        963
+      ],
+      "width": 1723,
+      "height": 963,
+      "asset_path": "assets/013_sun_body.png"
+    },
+    {
+      "index": 14,
+      "name": "Biology",
+      "kind": "pixel",
+      "path": "Biology",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        229,
+        261,
+        418,
+        313
+      ],
+      "width": 189,
+      "height": 52,
+      "asset_path": "assets/014_Biology.png"
+    },
+    {
+      "index": 15,
+      "name": "00:00",
+      "kind": "type",
+      "path": "00:00",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        132,
+        95,
+        520,
+        212
+      ],
+      "width": 388,
+      "height": 117,
+      "asset_path": "assets/015_00_00.png",
+      "text": "00:00"
+    },
+    {
+      "index": 16,
+      "name": "icons",
+      "kind": "pixel",
+      "path": "icons",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        25,
+        1819,
+        168,
+        2019
+      ],
+      "width": 143,
+      "height": 200,
+      "asset_path": "assets/016_icons.png"
+    },
+    {
+      "index": 18,
+      "name": "New group",
+      "kind": "group",
+      "path": "New group",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 19,
+      "name": "other humans",
+      "kind": "pixel",
+      "path": "New group / other humans",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        2188,
+        1514,
+        2680,
+        1925
+      ],
+      "width": 492,
+      "height": 411,
+      "asset_path": "assets/019_other_humans.png"
+    },
+    {
+      "index": 20,
+      "name": "human faces",
+      "kind": "pixel",
+      "path": "New group / human faces",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        2266,
+        1549,
+        2653,
+        1680
+      ],
+      "width": 387,
+      "height": 131,
+      "asset_path": "assets/020_human_faces.png"
+    },
+    {
+      "index": 21,
+      "name": "star 5",
+      "kind": "group",
+      "path": "star 5",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 22,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 5 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        1244,
+        372,
+        1394,
+        571
+      ],
+      "width": 150,
+      "height": 199,
+      "asset_path": "assets/022_Layer_22.png"
+    },
+    {
+      "index": 23,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 5 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 27,
+      "bbox": [
+        1235,
+        362,
+        1405,
+        583
+      ],
+      "width": 170,
+      "height": 221,
+      "asset_path": "assets/023_Layer_22.png"
+    },
+    {
+      "index": 24,
+      "name": "star 4",
+      "kind": "group",
+      "path": "star 4",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 25,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 4 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        979,
+        740,
+        1106,
+        908
+      ],
+      "width": 127,
+      "height": 168,
+      "asset_path": "assets/025_Layer_22.png"
+    },
+    {
+      "index": 26,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 4 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 27,
+      "bbox": [
+        971,
+        732,
+        1114,
+        918
+      ],
+      "width": 143,
+      "height": 186,
+      "asset_path": "assets/026_Layer_22.png"
+    },
+    {
+      "index": 27,
+      "name": "star 3",
+      "kind": "group",
+      "path": "star 3",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 28,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 3 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        1308,
+        10,
+        1423,
+        120
+      ],
+      "width": 115,
+      "height": 110,
+      "asset_path": "assets/028_Layer_22.png"
+    },
+    {
+      "index": 29,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 3 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 27,
+      "bbox": [
+        1301,
+        10,
+        1430,
+        129
+      ],
+      "width": 129,
+      "height": 119,
+      "asset_path": "assets/029_Layer_22.png"
+    },
+    {
+      "index": 30,
+      "name": "star 2",
+      "kind": "group",
+      "path": "star 2",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 31,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 2 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        2439,
+        991,
+        2554,
+        1101
+      ],
+      "width": 115,
+      "height": 110,
+      "asset_path": "assets/031_Layer_22.png"
+    },
+    {
+      "index": 32,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 2 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 27,
+      "bbox": [
+        2432,
+        991,
+        2561,
+        1110
+      ],
+      "width": 129,
+      "height": 119,
+      "asset_path": "assets/032_Layer_22.png"
+    },
+    {
+      "index": 33,
+      "name": "star 1",
+      "kind": "group",
+      "path": "star 1",
+      "is_group": true,
+      "visible": true,
+      "opacity": 255,
+      "bbox": null
+    },
+    {
+      "index": 34,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 1 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        931,
+        281,
+        1057,
+        447
+      ],
+      "width": 126,
+      "height": 166,
+      "asset_path": "assets/034_Layer_22.png"
+    },
+    {
+      "index": 35,
+      "name": "Layer 22",
+      "kind": "pixel",
+      "path": "star 1 / Layer 22",
+      "is_group": false,
+      "visible": true,
+      "opacity": 27,
+      "bbox": [
+        924,
+        272,
+        1065,
+        457
+      ],
+      "width": 141,
+      "height": 185,
+      "asset_path": "assets/035_Layer_22.png"
+    },
+    {
+      "index": 36,
+      "name": "GOOD JOB ALEX!",
+      "kind": "pixel",
+      "path": "GOOD JOB ALEX!",
+      "is_group": false,
+      "visible": true,
+      "opacity": 255,
+      "bbox": [
+        1483,
+        1003,
+        2222,
+        1323
+      ],
+      "width": 739,
+      "height": 320,
+      "asset_path": "assets/036_GOOD_JOB_ALEX.png"
+    }
+  ]
+}

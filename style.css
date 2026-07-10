@@ -1,0 +1,338 @@
+/* Design System and Tokens */
+:root {
+  --canvas-width: 2732px;
+  --canvas-height: 2048px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Responsive Canvas Container */
+.canvas-container {
+  position: relative;
+  width: 100vw;
+  height: calc(100vw * (2048 / 2732));
+  max-width: calc(100vh * (2732 / 2048));
+  max-height: 100vh;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  background: #000;
+}
+
+.layer-group {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.layer-item {
+  position: absolute;
+  pointer-events: auto;
+  object-fit: contain;
+}
+
+/* Layer: Background */
+.layer-background-0 {
+  left: 0.0000%;
+  top: 0.0000%;
+  width: 100.0000%;
+  height: 100.0000%;
+  z-index: 0;
+}
+
+/* Layer: yellow bg */
+.layer-yellow-bg-1 {
+  left: 0.0000%;
+  top: 0.0000%;
+  width: 100.0000%;
+  height: 100.0000%;
+  z-index: 1;
+  opacity: 0.855;
+}
+
+/* Layer: sun beam */
+.layer-sun-beam-3 {
+  left: 0.0000%;
+  top: 0.3906%;
+  width: 100.0000%;
+  height: 99.6094%;
+  z-index: 3;
+  opacity: 0.686;
+}
+
+/* Layer: foreground */
+.layer-foreground-4 {
+  left: 0.0000%;
+  top: 46.6309%;
+  width: 100.0000%;
+  height: 53.3691%;
+  z-index: 4;
+}
+
+/* Layer: Layer 17 */
+.layer-layer-17-6 {
+  left: 1.4641%;
+  top: 43.6035%;
+  width: 43.5212%;
+  height: 56.3965%;
+  z-index: 6;
+}
+
+/* Layer: rope */
+.layer-rope-7 {
+  left: 22.0717%;
+  top: 23.3398%;
+  width: 53.1845%;
+  height: 49.1699%;
+  z-index: 7;
+}
+
+/* Layer: Layer 15 */
+.layer-layer-15-8 {
+  left: 11.7130%;
+  top: 47.7051%;
+  width: 46.5959%;
+  height: 44.6777%;
+  z-index: 8;
+}
+
+/* Layer: Layer 16 */
+.layer-layer-16-9 {
+  left: 17.2767%;
+  top: 60.3027%;
+  width: 7.2108%;
+  height: 7.4219%;
+  z-index: 9;
+}
+
+/* Layer: Layer 19 */
+.layer-layer-19-10 {
+  left: 14.3851%;
+  top: 66.5527%;
+  width: 8.1625%;
+  height: 7.6660%;
+  z-index: 10;
+  opacity: 0.506;
+}
+
+/* Layer: sun glow */
+.layer-sun-glow-11 {
+  left: 39.3851%;
+  top: 1.7578%;
+  width: 60.6149%;
+  height: 65.9668%;
+  z-index: 11;
+}
+
+/* Layer: sun flare */
+.layer-sun-flare-12 {
+  left: 53.5139%;
+  top: 0.0000%;
+  width: 46.4861%;
+  height: 43.8965%;
+  z-index: 12;
+}
+
+/* Layer: sun body */
+.layer-sun-body-13 {
+  left: 33.6384%;
+  top: 0.0000%;
+  width: 63.0673%;
+  height: 47.0215%;
+  z-index: 13;
+}
+
+/* Layer: Biology */
+.layer-biology-14 {
+  left: 8.3821%;
+  top: 12.7441%;
+  width: 6.9180%;
+  height: 2.5391%;
+  z-index: 14;
+}
+
+/* Layer: 00:00 */
+.layer-00_00-15 {
+  left: 4.8316%;
+  top: 4.6387%;
+  width: 14.2020%;
+  height: 5.7129%;
+  z-index: 15;
+}
+
+/* Layer: icons */
+.layer-icons-16 {
+  left: 0.9151%;
+  top: 88.8184%;
+  width: 5.2343%;
+  height: 9.7656%;
+  z-index: 16;
+}
+
+/* Group: New group */
+.layer-new-group-18 {
+  z-index: 18;
+}
+
+/* Layer: New group / other humans */
+.layer-new-group-other-humans-19 {
+  left: 80.0878%;
+  top: 73.9258%;
+  width: 18.0088%;
+  height: 20.0684%;
+  z-index: 19;
+}
+
+/* Layer: New group / human faces */
+.layer-new-group-human-faces-20 {
+  left: 82.9429%;
+  top: 75.6348%;
+  width: 14.1654%;
+  height: 6.3965%;
+  z-index: 20;
+}
+
+/* Group: star 5 */
+.layer-star-5-21 {
+  z-index: 21;
+}
+
+/* Layer: star 5 / Layer 22 */
+.layer-star-5-layer-22-22 {
+  left: 45.5344%;
+  top: 18.1641%;
+  width: 5.4905%;
+  height: 9.7168%;
+  z-index: 22;
+}
+
+/* Layer: star 5 / Layer 22 */
+.layer-star-5-layer-22-23 {
+  left: 45.2050%;
+  top: 17.6758%;
+  width: 6.2225%;
+  height: 10.7910%;
+  z-index: 23;
+  opacity: 0.106;
+}
+
+/* Group: star 4 */
+.layer-star-4-24 {
+  z-index: 24;
+}
+
+/* Layer: star 4 / Layer 22 */
+.layer-star-4-layer-22-25 {
+  left: 35.8346%;
+  top: 36.1328%;
+  width: 4.6486%;
+  height: 8.2031%;
+  z-index: 25;
+}
+
+/* Layer: star 4 / Layer 22 */
+.layer-star-4-layer-22-26 {
+  left: 35.5417%;
+  top: 35.7422%;
+  width: 5.2343%;
+  height: 9.0820%;
+  z-index: 26;
+  opacity: 0.106;
+}
+
+/* Group: star 3 */
+.layer-star-3-27 {
+  z-index: 27;
+}
+
+/* Layer: star 3 / Layer 22 */
+.layer-star-3-layer-22-28 {
+  left: 47.8770%;
+  top: 0.4883%;
+  width: 4.2094%;
+  height: 5.3711%;
+  z-index: 28;
+}
+
+/* Layer: star 3 / Layer 22 */
+.layer-star-3-layer-22-29 {
+  left: 47.6208%;
+  top: 0.4883%;
+  width: 4.7218%;
+  height: 5.8105%;
+  z-index: 29;
+  opacity: 0.106;
+}
+
+/* Group: star 2 */
+.layer-star-2-30 {
+  z-index: 30;
+}
+
+/* Layer: star 2 / Layer 22 */
+.layer-star-2-layer-22-31 {
+  left: 89.2753%;
+  top: 48.3887%;
+  width: 4.2094%;
+  height: 5.3711%;
+  z-index: 31;
+}
+
+/* Layer: star 2 / Layer 22 */
+.layer-star-2-layer-22-32 {
+  left: 89.0190%;
+  top: 48.3887%;
+  width: 4.7218%;
+  height: 5.8105%;
+  z-index: 32;
+  opacity: 0.106;
+}
+
+/* Group: star 1 */
+.layer-star-1-33 {
+  z-index: 33;
+}
+
+/* Layer: star 1 / Layer 22 */
+.layer-star-1-layer-22-34 {
+  left: 34.0776%;
+  top: 13.7207%;
+  width: 4.6120%;
+  height: 8.1055%;
+  z-index: 34;
+}
+
+/* Layer: star 1 / Layer 22 */
+.layer-star-1-layer-22-35 {
+  left: 33.8214%;
+  top: 13.2812%;
+  width: 5.1611%;
+  height: 9.0332%;
+  z-index: 35;
+  opacity: 0.106;
+}
+
+/* Layer: GOOD JOB ALEX! */
+.layer-good-job-alex_-36 {
+  left: 54.2826%;
+  top: 48.9746%;
+  width: 27.0498%;
+  height: 15.6250%;
+  z-index: 36;
+}
