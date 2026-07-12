@@ -154,6 +154,18 @@ body {
   animation: sun-flare-rotate 30s linear infinite;
 }
 
+/* Layer: sun flare duplicate */
+.layer-sun-flare-12-dup {
+  left: 53.5139%;
+  top: 0.0000%;
+  width: 46.4861%;
+  height: 43.8965%;
+  z-index: 12;
+  transform-origin: 59.3055% 28.7743%;
+  animation: sun-flare-rotate 30s linear infinite;
+  animation-delay: -15s;
+}
+
 /* Layer: sun body */
 .layer-sun-body-13 {
   left: 33.6384%;
