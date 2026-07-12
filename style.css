@@ -145,22 +145,22 @@ body {
 
 /* Layer: sun flare */
 .layer-sun-flare-12 {
-  left: 53.5139%;
-  top: 0.0000%;
-  width: 46.4861%;
-  height: 43.8965%;
+  left: 55.1757%;
+  top: -21.7017%;
+  width: 51.0615%;
+  height: 66.5527%;
   z-index: 12;
-  transform-origin: 59.3055% 28.7743%;
+  transform-origin: 50.7369% 51.5870%;
   animation: sun-flare-rotate 30s linear infinite;
 }
 
 
 /* Layer: sun body */
 .layer-sun-body-13 {
-  left: 33.6384%;
-  top: 0.0000%;
-  width: 63.0673%;
-  height: 47.0215%;
+  left: 65.8997%;
+  top: -6.3696%;
+  width: 29.7950%;
+  height: 36.7676%;
   z-index: 13;
 }
 
